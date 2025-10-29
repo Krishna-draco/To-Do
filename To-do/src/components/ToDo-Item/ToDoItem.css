@@ -1,0 +1,43 @@
+.item-container{
+   display: flex;
+   flex-direction: row;
+   width: 100%;
+   justify-content: center;
+   align-items: center;
+   gap: 7px;
+}
+
+.task-content{
+   width: 100%;
+   display: flex;
+   flex-direction: row;
+   background-color: rgb(218, 240, 248);
+   justify-content: space-around;
+   align-items: center;
+}
+
+.task{
+   width: 80%;
+   padding: 7px;
+}
+
+.edit-inp{
+   width: 80%;
+   padding: 3px;
+   border: 1px solid gray;
+   border-radius: 4px;
+}
+.edit-icon{
+   width: 20px;
+   height: 20px;
+}
+
+.tick{
+   color: green;
+   padding: 7px;
+   font-size:13px;
+   font-weight: bolder;
+   border-radius: 5px;
+   border: none;
+   background-color: rgb(239, 165, 165);
+}

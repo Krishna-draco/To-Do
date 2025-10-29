@@ -1,0 +1,10 @@
+*{
+   margin: 0px;
+   padding: 0px;
+}
+
+.idx{
+   background-color: rgb(232, 226, 226);
+   height: 100vh;
+   width: 100vw;
+}
